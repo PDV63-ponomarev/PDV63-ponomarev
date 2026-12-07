@@ -60,7 +60,7 @@ Pycharm, VSCode, Jenkins, Selenium, Selene, Playwright, Git, Allure, IntelliJ ID
 5) [JAVA "Трекер задач v4". Сохранение задач в файл](https://github.com/PDV63-ponomarev/java_praktikun_project5)
 6) [JAVA "Трекер задач v5". Добавление продолжительности и тестов](https://github.com/PDV63-ponomarev/java_praktikun_project6)  
 7) [JAVA "Трекер задач v6". Подключение HTTP вариацию](https://github.com/PDV63-ponomarev/java_praktikun_project7)
-8) [JAVA "Filmorate"(https://github.com/PDV63-ponomarev/filmorate)]
+8) [JAVA "Filmorate"](https://github.com/PDV63-ponomarev/filmorate)
 
 </details>
 
